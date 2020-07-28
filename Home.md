@@ -1,1 +1,5 @@
-# Instalação do zabbix
+# Instalação do zabbix - TimescaleDB
+
+`dnf update -y`
+
+
